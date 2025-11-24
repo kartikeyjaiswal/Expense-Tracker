@@ -22,7 +22,7 @@ app.use(cookieParser());
 
 // cors setup
 const corsOption = {
-    origin: ['http://localhost:5173','https://exprensio.netlify.app'],
+    origin: ['http://localhost:5173','https://expense-tracker-pmt6.vercel.app'],
     credentials: true
 }
 app.use(cors(corsOption));
